@@ -1,0 +1,13 @@
+[project]
+name = "ceia-b06-pln2-tp1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.28.1",
+    "ipykernel>=7.1.0",
+    "matplotlib>=3.10.8",
+    "torch>=2.9.1",
+    "tqdm>=4.67.1",
+]
